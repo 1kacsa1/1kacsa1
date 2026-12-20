@@ -22,7 +22,7 @@
  `MMMMMMMMMMMMMMMMMMMMMMMM`           Target: Junior Security / SOC / Lab mastery
   sMMMMMMMMMMMMMMMMMMMMMMs            Discord: 1kacsa1
   `dMMMMMMMMMMMMMMMMMMMMd`            GitHub: [github.com/1kacsa1](https://github.com/1kacsa1)
-   `yMMMMMMMMMMMMMMMMMMy`             
+   `yMMMMMMMMMMMMMMMMMMy`             Projects: SecurityGuard v0.2.0
     `+NMMMMMMMMMMMMMMN+`              
       `/mMMMMMMMMMMm/`                
        `-/oydNNdyo/-`
